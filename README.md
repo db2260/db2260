@@ -1,42 +1,21 @@
-### Hi, I'm Deeptha 👋
+# Hi, I'm Deeptha 👋
 
-**FPGA Developer | Embedded Firmware Engineer | Hardware Designer**
+I'm a Computer Engineering graduate who enjoys building things where custom silicon meets embedded software.
 
-I build deterministic hardware architectures, low-latency video processing pipelines, and bare-metal/RTOS firmware—bridging silicon, PCBs, and high-speed software.
+Most of my projects revolve around a simple question:
 
----
+> How can we make hardware and embedded systems faster, deterministic, and smarter?
 
-### 🛠️ Tech Stack & Tooling
+⚡ Interests
 
-**HDL & FPGA Design**
-![VHDL](https://img.shields.io/badge/VHDL-154360?style=flat-square)
-![Verilog](https://img.shields.io/badge/Verilog-2E4053?style=flat-square)
-![Xilinx Vivado](https://img.shields.io/badge/Xilinx_Vivado-E01E5A?style=flat-square)
+- FPGA & RTL Design
+- Optical Design
+- Electrical Machines
+- VLSI Design
+- Digital Signal Processing
+- PCB Design 
+- Embedded Linux  
 
-**Embedded & Systems**
-![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=c%2B%2B&logoColor=white)
-![C](https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black)
-![Qt](https://img.shields.io/badge/Qt-41CD52?style=flat-square&logo=qt&logoColor=white)
-![RTSP / Video Pipelines](https://img.shields.io/badge/RTSP_%2F_BT.656-333333?style=flat-square)
+🌟 Fun Fact
 
-**EDA & PCB Design**
-![CircuitMaker](https://img.shields.io/badge/CircuitMaker-F39C12?style=flat-square)
-![Quilter](https://img.shields.io/badge/Quilter-5B2C6F?style=flat-square)
-![ProtoFlow](https://img.shields.io/badge/ProtoFlow-1F618D?style=flat-square)
-
----
-
-### 🔭 Highlighted Focus Areas
-- **FPGA Video Processing:** Designing real-time RTL pipelines for cropping, scaling, and stream conversion (e.g., BT.656).
-- **Low-Latency Streaming:** Engineering C++ RTSP streaming architectures for live-view embedded applications.
-- **Firmware & Hardware Bring-Up:** Developing microcontroller firmware, pogo-pin interface switching, and custom schematics/PCBs.
-
----
-
-### 📊 GitHub Activity
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=tokyonight&hide_border=true)
-
----
-
-### 📫 Connect
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](YOUR_LINKEDIN_URL)
+I spend an unreasonable amount of time bending Moore's law.
